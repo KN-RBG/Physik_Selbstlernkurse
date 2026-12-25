@@ -31,3 +31,7 @@ Die bisherige Kursadresse und der Schlüssel für den lokal gespeicherten LF-Ler
 | 8 | [Atom- und Quantenphysik](https://kn-rbg.github.io/Physik_Selbstlernkurse/kurse/atom-quantenphysik/) | 10 / 34 | 19 / 69 | [HTML](https://kn-rbg.github.io/Physik_Selbstlernkurse/kurse/atom-quantenphysik/index.html) |
 
 Alle acht Kurse: Version 1, freigegeben und zur Veröffentlichung integriert. 155 Stationen und 505 Lernchecks; 2.191 Browser-Prüfgruppen bestanden. Nach LaTeX-Korrekturen in fünf Kursen erneut 1.247 Prüfgruppen bestanden. 177 Stationen aller neun Kurse auf sichtbare Formeln und ungerenderten TeX-Code geprüft. Die neuen Kurse verwenden kurs- und pfadspezifische Lernstände, HTML/PDF/Text/JSON-Funktionen; keine serverseitigen Benutzerdaten. Originaler B-Feld-Kurs unverändert. Native Windows- und weitere Browser-Engines stehen als Praxisprüfung aus.
+
+## Darstellungsoptimierung – 25.12.2026
+
+Alle neun Selbstlernkurse: Inline-MathML wird an der Textgrundlinie ausgerichtet; lange Formeln und Musterlösungen können lokal horizontal scrollen. 1.062 Darstellungsprüfungen in 177 Stationen bei vier Bildschirmgrößen bestanden. Kursdaten, mathematische Ausdrücke, Lernchecks, JSON-Formate, Speicherkennungen und Kursadressen sind unverändert. Freigabe erteilt.
