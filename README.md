@@ -4,9 +4,21 @@
 
 ## Kursstufe JG1/JG2
 
-- [Kapitel 2: Das magnetische Feld](https://kn-rbg.github.io/Physik_Selbstlernkurse/kurse/magnetisches-feld/)
+| Kap. | Kurs | BF Stationen / Checks | LF Stationen / Checks | Download |
+| --- | --- | ---: | ---: | --- |
+| 1 | [Elektrisches Feld](https://kn-rbg.github.io/Physik_Selbstlernkurse/kurse/elektrisches-feld/) | 9 / 19 | 15 / 32 | [HTML](https://kn-rbg.github.io/Physik_Selbstlernkurse/kurse/elektrisches-feld/index.html) |
+| 2 | [Das magnetische Feld](https://kn-rbg.github.io/Physik_Selbstlernkurse/kurse/magnetisches-feld/) | 9 / 30 | 13 / 40 | [HTML](https://kn-rbg.github.io/Physik_Selbstlernkurse/kurse/magnetisches-feld/index.html) |
+| 3 | [Induktion](https://kn-rbg.github.io/Physik_Selbstlernkurse/kurse/induktion/) | 8 / 25 | 13 / 41 | [HTML](https://kn-rbg.github.io/Physik_Selbstlernkurse/kurse/induktion/index.html) |
+| 4 | [Mechanische Schwingungen](https://kn-rbg.github.io/Physik_Selbstlernkurse/kurse/mechanische-schwingungen/) | 8 / 25 | 11 / 43 | [HTML](https://kn-rbg.github.io/Physik_Selbstlernkurse/kurse/mechanische-schwingungen/index.html) |
+| 4 | [Elektromagnetische Schwingungen](https://kn-rbg.github.io/Physik_Selbstlernkurse/kurse/elektromagnetische-schwingungen/) | 3 / 10 | 5 / 20 | [HTML](https://kn-rbg.github.io/Physik_Selbstlernkurse/kurse/elektromagnetische-schwingungen/index.html) |
+| 5 | [Mechanische Wellen](https://kn-rbg.github.io/Physik_Selbstlernkurse/kurse/mechanische-wellen/) | 7 / 21 | 9 / 34 | [HTML](https://kn-rbg.github.io/Physik_Selbstlernkurse/kurse/mechanische-wellen/index.html) |
+| 6 | [Elektromagnetische Wellen](https://kn-rbg.github.io/Physik_Selbstlernkurse/kurse/elektromagnetische-wellen/) | 5 / 16 | 12 / 43 | [HTML](https://kn-rbg.github.io/Physik_Selbstlernkurse/kurse/elektromagnetische-wellen/index.html) |
+| 7 | [Interferenzphänomene](https://kn-rbg.github.io/Physik_Selbstlernkurse/kurse/interferenz/) | 8 / 25 | 13 / 48 | [HTML](https://kn-rbg.github.io/Physik_Selbstlernkurse/kurse/interferenz/index.html) |
+| 8 | [Atom- und Quantenphysik](https://kn-rbg.github.io/Physik_Selbstlernkurse/kurse/atom-quantenphysik/) | 10 / 34 | 19 / 69 | [HTML](https://kn-rbg.github.io/Physik_Selbstlernkurse/kurse/atom-quantenphysik/index.html) |
 
-Der Kurs läuft direkt im Browser; die eigenständig lauffähige HTML-Datei steht auf der Kursübersicht zum Download bereit. Der Kurs enthält zwei getrennte Lernpfade:
+Alle neun Kurse sind veröffentlicht; Stationenzahl inklusive Abschluss. Insgesamt 177 Stationen und 575 Lernchecks (18 getrennte BF-/LF-Pfade). Die neuen Kurse nutzen jeweils eigene JSON-Sicherungen (Version 1, Kurskennung und Lernpfad); ältere Sicherungen des B-Feld-Kurses bleiben kompatibel.
+
+Jeder Kurs läuft direkt im Browser; die eigenständig lauffähigen HTML-Dateien stehen auf der Kursübersicht zum Download bereit. Der bisherige B-Feld-Kurs enthält unverändert diese zwei Lernpfade:
 
 | Lernpfad | Lernstationen + Abschluss | Simulationen | Lerncheck-Aufgaben | Richtzeit |
 | --- | ---: | ---: | ---: | ---: |
